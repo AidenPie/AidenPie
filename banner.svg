@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Mayank Agrawal, building AanganSe" font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#FFFFFF">
+<defs><clipPath id="c"><rect width="1200" height="320" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="320" fill="#C2532F"/>
+<g transform="translate(790 -70) scale(4.6)" fill="#D9764F"><path id="p" d="M24 8H43A3 3 0 0 1 46 11V24A3 3 0 0 1 43 27H31A4 4 0 0 0 27 31V43A3 3 0 0 1 24 46H11A3 3 0 0 1 8 43V24A16 16 0 0 1 24 8Z"/><use href="#p" transform="rotate(90 50 50)"/><use href="#p" transform="rotate(180 50 50)"/><use href="#p" transform="rotate(270 50 50)"/><circle cx="50" cy="50" r="10" fill="#F4A524"/></g>
+<text x="64" y="142" font-size="68" font-weight="700">Mayank Agrawal</text>
+<text x="66" y="196" font-size="30">Building AanganSe, the neighbourhood</text>
+<text x="66" y="236" font-size="30">app inside a housing society</text></g></svg>
